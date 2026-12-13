@@ -37,6 +37,7 @@ def ujednolic(label):
     return MAPA[label.lower()]
 ```
 
+## LINK DO GITGUBA https://github.com/damianero47/Klasyfikacja-tekstu-i-analiza-sentymentu
 ## 3. Wyniki
 
 **Cały zbiór (n = 30)**
