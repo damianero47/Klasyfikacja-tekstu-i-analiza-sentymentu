@@ -1,8 +1,11 @@
 # Sprawozdanie laboratoryjne
 
 **Przedmiot:** Uczenie głębokie w systemach rozpoznawania i przetwarzania mowy
+
 **Zajęcia nr / temat:** 9 — Klasyfikacja tekstu i analiza sentymentu
-**Autor / grupa:** Damian Skorupa / …
+
+**Autor / grupa:** Damian Skorupa / GL03
+
 **Data:** 13.12.2026
 
 ## 1. Cel ćwiczenia
@@ -53,8 +56,9 @@ def ujednolic(label):
 | negatywny | 0,88 / 0,70 / 0,78 | 0,75 / 0,30 / 0,43 |
 
 **Macierze pomyłek** (wiersze: etykieta ręczna, kolumny: predykcja)
+<img width="2250" height="690" alt="lab09_macierze" src="https://github.com/user-attachments/assets/95dc690e-203c-4d29-b5e5-699d3c26bca0" />
 
-![Macierze pomyłek](lab09_macierze.png)
+
 
 **Części zbioru (n = 15)**
 
@@ -96,4 +100,3 @@ W nawiasach podaję pewność modelu (score).
 
 ---
 
-Prowadzący: dr Tomasz Cieplak / mgr inż. Patryk Marek, Rok akademicki: 2026/27
